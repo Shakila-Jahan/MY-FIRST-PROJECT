@@ -1,0 +1,44 @@
+ *{
+        margin: 0;
+    }
+
+
+    .header{
+        height: 400px;
+        /*background-color: rgb(82, 11, 88);*/
+        background-image: url('as\ 4.jpg');
+        /*background-repeat: no-repeat ;*/
+        /*background-repeat: repeat-x;*/
+        /*background-repeat: repeat-y;*/
+        bac
+    }
+    h3{
+        color: blue;
+        font-size: 40px ;
+    }
+
+    h4{
+        color: brown;
+        font-size: 40px;
+        text-decoration: underline;
+        font-style: italic;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       
+        /*display: none; */
+        /*visibility: hidden; */
+
+    }
+
+    .incidunt{
+        border: 1px solid rgb(235, 50, 195) ;
+        /*display: block;*/ 
+    }
+    .blog{
+        background-color: aqua;
+        border: 5px solid pink;
+        border-radius: 10px;
+        margin: 10px;
+        padding: 20px;
+        text-align: justify;
+        box-shadow:3px 5px 5px  blueviolet     ;
+    }
